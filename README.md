@@ -5,7 +5,7 @@
 ## 🚀 Live Demo
 
 Explore the portal:  
-[https://revelations-guide.onrender.com](https://revelations-guide.onrender.com)
+[https://revelations-guide-og-reference.onrender.com](https://revelations-guide-og-reference.onrender.com)
 
 ## 📸 Screenshot
 
